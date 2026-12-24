@@ -21,7 +21,7 @@ You need Windows 10 or 11, 64-bit. Nothing in it can be bought.
 **Windows shows a warning?** The file has no paid signing certificate, so Windows does not know it yet. The SHA-256 of the file is
 
 ```
-4295ce1c03c8945b6d9a9efa55a5f67aac823526a0902f838ddd7c8d94b7365d
+a025e090ce88b4e315eeeb999547cf9ce5d88d46545e1c8355016252c042bd55
 ```
 
 Compare it with yours before you choose *More info → Run anyway*:
