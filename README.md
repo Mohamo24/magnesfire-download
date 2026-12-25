@@ -14,20 +14,20 @@ Open **[Releases](../../releases/latest)** and take the file:
 
 | File | For |
 | --- | --- |
-| `MAGNESFIRE-Setup-1.2.1.exe` | Installs the launcher. Take this one if you are not sure. |
+| `MAGNESFIRE-Setup-1.3.0.exe` | Installs the launcher. Take this one if you are not sure. |
 
 You need Windows 10 or 11, 64-bit. Nothing in it can be bought.
 
 **Windows shows a warning?** The file has no paid signing certificate, so Windows does not know it yet. The SHA-256 of the file is
 
 ```
-1ee1c7953a3bd00486f84b575adcb139f2e2d6a666c34f7e35c8de5ebd3732f9
+d5941c4c46f1b196d49e7075f5ce91a893b40d73947f934b5bdff47a70e18c75
 ```
 
 Compare it with yours before you choose *More info → Run anyway*:
 
 ```
-certutil -hashfile MAGNESFIRE-Setup-1.2.1.exe SHA256
+certutil -hashfile MAGNESFIRE-Setup-1.3.0.exe SHA256
 ```
 
 You can sign in with a Microsoft account or make an offline one. Until an account that owns Minecraft has signed in on your PC, the launcher starts Mojang's demo.
@@ -38,7 +38,7 @@ You can sign in with a Microsoft account or make an offline one. Until an accoun
 
 لانشر وكلاينت مجاني لماينكرافت جافا، من Magnes_1ium. هذه الصفحة لملف التثبيت فقط.
 
-1. افتح **[Releases](../../releases/latest)** ونزّل `MAGNESFIRE-Setup-1.2.1.exe`.
+1. افتح **[Releases](../../releases/latest)** ونزّل `MAGNESFIRE-Setup-1.3.0.exe`.
 2. تحتاج إلى ويندوز 10 أو 11 بنظام 64 بت.
 3. إن ظهر تحذير من ويندوز، فالسبب أن الملف بلا شهادة توقيع مدفوعة. قارن رمز SHA-256 المكتوب أعلاه برمز ملفك، ثم اختر *More info* وبعدها *Run anyway*.
 
